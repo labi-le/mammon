@@ -9,7 +9,7 @@
 
 let
   androidComposition = pkgs.androidenv.composeAndroidPackages {
-    platformVersions = [ "35" ];
+    platformVersions = [ "37" ];
     buildToolsVersions = [ "36.0.0" ];
   };
   androidSdk = androidComposition.androidsdk;

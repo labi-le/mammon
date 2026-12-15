@@ -6,7 +6,7 @@
 
 Module `:app` is the only Gradle module. Package root: `app.mammon`, with two shadowed
 library classes under `com.emc.ecs.nfsclient.network` (see Vendored below).
-Config: `applicationId app.mammon`, minSdk 26, compile/target SDK 35.
+Config: `applicationId app.mammon`, minSdk 26, compile SDK 37, target SDK 35.
 
 ## As it exists
 

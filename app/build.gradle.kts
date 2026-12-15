@@ -14,7 +14,7 @@ plugins {
 
 android {
     namespace = "app.mammon"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "app.mammon"

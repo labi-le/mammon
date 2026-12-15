@@ -38,7 +38,7 @@ succeeds — Magisk's own flow is the only proof.
 
 ## Build
 
-The toolchain (JDK 17, Android SDK 35) comes from the nix shell, so always build
+The toolchain (JDK 17, Android SDK 37) comes from the nix shell, so always build
 through it:
 
 ```sh

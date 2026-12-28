@@ -270,6 +270,6 @@ dependencies {
     implementation("org.dcache:nfs4j-core:0.28.5") {
         exclude(group = "com.sleepycat", module = "je")
     }
-    implementation("org.dcache:oncrpc4j-core:3.4.3")
+    implementation("org.dcache:oncrpc4j-core:3.4.4")
     testImplementation("junit:junit:4.13.2")
 }
